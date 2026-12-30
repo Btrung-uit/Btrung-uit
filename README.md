@@ -5,43 +5,13 @@
 
   <a href="https://www.linkedin.com/in/baotrung2k7"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:baotrung2k7@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://portfolio-baotrung2k7.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View%20projects-6366F1?style=for-the-badge" alt="Portfolio website" /></a>
   <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City-334155?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white" alt="Ho Chi Minh City, Vietnam" />
 </div>
 
 ## About me
 
-I am a second-year **Software Engineering student at UIT, VNU-HCM**, with a current GPA of **8.47/10**. I build full-stack and desktop applications with **C#/.NET, React, TypeScript, and SQL Server**, with an emphasis on clear domain rules, maintainable architecture, and reliable team workflows.
-
-- Building **TeamPulse**, a full-stack collaboration hub for university project teams
-- Experienced in leading and coordinating teams of **4–16 members**
-- Comfortable moving from requirements and database design to implementation, testing, and delivery
-- Preparing for software engineering internship opportunities while continuing to deepen my .NET and React skills
-
-## Tech stack
-
-**Backend & data**
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Engineering tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-
-Also worked with **C++, WPF, WinForms, Firebase, Vercel, Framer Motion, and Linux**.
+I am a second-year **Software Engineering student at UIT, VNU-HCM** (GPA **8.47/10**), preparing for **Software Engineer Intern** opportunities in .NET and full-stack development. I build web and Windows desktop applications, with experience leading teams of 3–16 members and delivering tested, documented software.
 
 ## Featured projects
 
@@ -51,30 +21,54 @@ Also worked with **C++, WPF, WinForms, Firebase, Vercel, Framer Motion, and Linu
 
 `Task → Evidence → Review → Contribution Report → Presentation`
 
-- Built a modular-monolith application with **ASP.NET Core, React, TypeScript, SQL Server, and EF Core**
-- Implemented workspace-scoped authorization, task and sprint planning, dependency validation, evidence review, dashboards, and Presentation Mode
-- Added reviewed, transactional **Excel onboarding and export**, automated tests, GitHub Actions CI, and a production-like Docker Compose workflow
-- Combined product direction, architecture, implementation, and delivery decisions into one coherent engineering workflow
+**Stack:** ASP.NET Core, React, TypeScript, EF Core, SQL Server, Docker.
+
+My contributions:
+
+- Implemented [workspace membership and role-based authorization](https://github.com/Btrung-uit/TeamPulse/pull/44), backed by [tenant isolation and identity tests](https://github.com/Btrung-uit/TeamPulse/pull/46).
+- Built [sprint and dependency planning](https://github.com/Btrung-uit/TeamPulse/pull/48), [evidence and manual review workflows](https://github.com/Btrung-uit/TeamPulse/pull/54), and [dashboard and contribution reporting](https://github.com/Btrung-uit/TeamPulse/pull/55).
+- Added [Excel template and export](https://github.com/Btrung-uit/TeamPulse/pull/58) and [automated CI quality gates](https://github.com/Btrung-uit/TeamPulse/pull/39).
 
 ### [Hotel & Booking Management System](https://github.com/Btrung-uit/HotelBookingManagerment) · Team lead · Completed · [Release v1.0.4](https://github.com/Btrung-uit/HotelBookingManagerment/releases/tag/v1.0.4)
 
 A **C# WinForms and SQL Server** desktop application for the hotel lifecycle from reservation and check-in through checkout, payment, and room turnover.
 
-- Led a three-member team through requirements, layered architecture, database design, integration, and final release
-- Implemented authentication, role-based access, payment and refund workflows, and printable invoices using C# and ADO.NET
-- Coordinated pull-request reviews, integration and regression testing, and project documentation
+- Led a three-member team and implemented the [three-tier foundation, SQL Server schema, and authentication](https://github.com/Btrung-uit/HotelBookingManagerment/pull/6).
+- Built [payments and printable invoices](https://github.com/Btrung-uit/HotelBookingManagerment/pull/21) using C# and ADO.NET, then delivered [booking and refund improvements](https://github.com/Btrung-uit/HotelBookingManagerment/pull/28).
+- Coordinated integration, regression testing, documentation, and the [final release](https://github.com/Btrung-uit/HotelBookingManagerment/pull/35).
+
+### [EasyToDoList](https://github.com/Btrung-uit/EasyToDoList) · Personal project · [Windows prerelease](https://github.com/Btrung-uit/EasyToDoList/releases/tag/v0.1.0-rc.3)
+
+An offline Windows task manager with Pomodoro sessions and pixel-art RPG progression, built with **C#, WPF, MVVM, EF Core, and SQLite**.
+
+- Designed task completion and undo to update progress and rewards within a single database transaction.
+- Implemented Pomodoro session recovery, shared timer state across views, and Windows tray integration.
+- Added xUnit tests and shipped a self-contained Windows installer and portable ZIP.
 
 ### [MIDAS Interactive Learning Website](https://github.com/Btrung-uit/KTCT-web-project) · [Live demo](https://ktct-nhom-1-web-project.vercel.app)
 
 A responsive learning experience built in six days by a 16-member team using **React, TypeScript, Tailwind CSS, Firebase, and Vercel**.
 
-- Turned course content into a 13-page interactive ebook and a 20-question quiz
-- Used Firebase for real-time leaderboard data and coordinated a fast, parallel team delivery
+- Led a 16-member team and delivered a 13-page interactive ebook and a 20-question quiz.
+- Built a real-time Firestore leaderboard and coordinated parallel delivery over six days.
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Backend & data | C#, ASP.NET Core, EF Core, ADO.NET, SQL Server, SQLite |
+| Frontend | React, TypeScript, Tailwind CSS, HTML, CSS |
+| Desktop | WPF, WinForms, MVVM |
+| Engineering | Git, GitHub Actions, Docker, xUnit, Visual Studio |
+| Additional experience | C++, Firebase, Vercel, Framer Motion, Linux |
 
 ## GitHub activity
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=Btrung-uit&amp;hide_border=true&amp;background=00000000&amp;ring=818CF8&amp;fire=38BDF8&amp;currStreakLabel=818CF8&amp;sideLabels=94A3B8&amp;dates=64748B&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0" alt="Trung's GitHub contribution streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Btrung-uit&amp;theme=github-dark-blue&amp;hide_border=true" />
+    <img height="165" src="https://streak-stats.demolab.com?user=Btrung-uit&amp;theme=default&amp;hide_border=true" alt="Trung's GitHub contribution streak" />
+  </picture>
 </div>
 
 ## Let's connect
