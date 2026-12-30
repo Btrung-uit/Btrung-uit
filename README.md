@@ -56,12 +56,13 @@ Also worked with **C++, WPF, WinForms, Firebase, Vercel, Framer Motion, and Linu
 - Added reviewed, transactional **Excel onboarding and export**, automated tests, GitHub Actions CI, and a production-like Docker Compose workflow
 - Combined product direction, architecture, implementation, and delivery decisions into one coherent engineering workflow
 
-### [Hotel & Booking Management System](https://github.com/Btrung-uit/HotelBookingManagerment) · Team lead · In progress
+### [Hotel & Booking Management System](https://github.com/Btrung-uit/HotelBookingManagerment) · Team lead · Completed · [Release v1.0.4](https://github.com/Btrung-uit/HotelBookingManagerment/releases/tag/v1.0.4)
 
 A **C# WinForms and SQL Server** desktop application for the hotel lifecycle from reservation and check-in through checkout, payment, and room turnover.
 
-- Organizing the project around a layered architecture with clear presentation, business, data-access, and domain boundaries
-- Leading foundation work, authentication, integration, pull-request review, and release coordination
+- Led a three-member team through requirements, layered architecture, database design, integration, and final release
+- Implemented authentication, role-based access, payment and refund workflows, and printable invoices using C# and ADO.NET
+- Coordinated pull-request reviews, integration and regression testing, and project documentation
 
 ### [MIDAS Interactive Learning Website](https://github.com/Btrung-uit/KTCT-web-project) · [Live demo](https://ktct-nhom-1-web-project.vercel.app)
 
